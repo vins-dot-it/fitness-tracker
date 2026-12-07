@@ -2,56 +2,56 @@
 
 const baseMeals = {
     ON: [
-        { pasto: "Colazione", icona: "🥞", alimenti: "Proteine 30 g; latte 250 ml; cereali 40 g; banana 120 g", kcal: 549, ordine: 1 },
+        { pasto: "Colazione", icona: "🥞", alimenti: "Proteine 35 g; latte 250 ml; cereali 40 g; banana 120 g", kcal: 570, ordine: 1 },
         { pasto: "Spuntino", icona: "🍎", alimenti: "Skyr 170 g; mandorle 10 g", kcal: 221, ordine: 2 },
         { pasto: "Pre-workout", icona: "💪", alimenti: "Pane integrale 40 g; banana 120 g (alt.: pane 40 g + miele 20 g)", kcal: 200, ordine: 3 },
-        { pasto: "Spuntino", icona: "🍇", alimenti: "Fiocchi di latte 150 g; un frutto", kcal: 214, ordine: 5 },
-        { pasto: "Pre nanna", icona: "🥛", alimenti: "Latte 200 ml; proteine 25 g; cereali 15-20 g (alt.: latte 150 ml + proteine 30 g + cereali 10 g)", kcal: 245, ordine: 7 }
+        { pasto: "Spuntino", icona: "🍇", alimenti: "Fiocchi di latte 200 g; un frutto", kcal: 265, ordine: 5 },
+        { pasto: "Pre nanna", icona: "🥛", alimenti: "Latte 200 ml; proteine 30 g; cereali 15 g", kcal: 265, ordine: 7 }
     ],
     OFF: [
-        { pasto: "Colazione", icona: "🥞", alimenti: "Proteine 30 g; latte 250 ml; cereali 30 g; un frutto", kcal: 492, ordine: 1 },
+        { pasto: "Colazione", icona: "🥞", alimenti: "Proteine 35 g; latte 250 ml; cereali 30 g; un frutto", kcal: 510, ordine: 1 },
         { pasto: "Spuntino", icona: "🍎", alimenti: "Yogurt greco 0% 170 g; mandorle 10 g", kcal: 214, ordine: 2 },
-        { pasto: "Spuntino", icona: "🍇", alimenti: "Fiocchi di latte 150 g; mezzo frutto", kcal: 180, ordine: 5 },
-        { pasto: "Pre nanna", icona: "🥛", alimenti: "Latte 200 ml; proteine 25 g; cereali 15-20 g (alt.: latte 150 ml + proteine 30 g + cereali 10 g)", kcal: 245, ordine: 7 }
+        { pasto: "Spuntino", icona: "🍇", alimenti: "Fiocchi di latte 200 g; mezzo frutto", kcal: 235, ordine: 5 },
+        { pasto: "Pre nanna", icona: "🥛", alimenti: "Latte 200 ml; proteine 30 g; cereali 10 g", kcal: 245, ordine: 7 }
     ],
     // Weekend: piano fisso, senza varianti
     SAB: [
         { pasto: "Colazione", icona: "🥞", alimenti: "Proteine di soia 30 g; latte 250 ml; cereali 40 g; biscotti 20 g; un frutto", kcal: 589, ordine: 1 },
         { pasto: "Spuntino", icona: "🍎", alimenti: "Yogurt 170 g", kcal: 150, ordine: 2 },
-        { pasto: "Pranzo", icona: "🍽️", alimenti: "Pasta o riso 100 g; proteine 100 g (pollo, manzo o tonno); verdure 200 g; Olio EVO 5 g", kcal: 550, ordine: 4, key: true },
+        { pasto: "Pranzo", icona: "🍽️", alimenti: "Pasta o riso 100 g; proteine 130 g (pollo, manzo o tonno); verdure 200 g; Olio EVO 5 g", kcal: 580, ordine: 4, key: true },
         { pasto: "Cena", icona: "🍕", alimenti: "Pizza e birra", kcal: 1050, ordine: 6, key: true }
     ],
     DOM: [
         { pasto: "Colazione", icona: "🥞", alimenti: "Proteine di soia 30 g; latte 250 ml; cereali 40 g; biscotti 20 g; un frutto", kcal: 589, ordine: 1 },
         { pasto: "Spuntino", icona: "🍎", alimenti: "Skyr 170 g; mandorle 20 g", kcal: 221, ordine: 2 },
-        { pasto: "Pranzo", icona: "🍽️", alimenti: "Riso basmati 140 g; Pollo 130 g; Verdure miste 250 g; Olio EVO 10 g", kcal: 765, ordine: 4, key: true },
-        { pasto: "Spuntino", icona: "🍇", alimenti: "Fiocchi di latte 150 g; un frutto", kcal: 214, ordine: 5 },
+        { pasto: "Pranzo", icona: "🍽️", alimenti: "Riso basmati 140 g; Pollo 150 g; Verdure miste 250 g; Olio EVO 10 g", kcal: 785, ordine: 4, key: true },
+        { pasto: "Spuntino", icona: "🍇", alimenti: "Fiocchi di latte 200 g; un frutto", kcal: 265, ordine: 5 },
         { pasto: "Cena", icona: "🌙", alimenti: "Bresaola 90 g; Pane integrale 70 g; Verdure miste 250 g; Olio EVO 10 g", kcal: 440, ordine: 6, key: true },
-        { pasto: "Pre nanna", icona: "🥛", alimenti: "Latte 200 ml; proteine 25 g; cereali 15 g", kcal: 245, ordine: 7 }
+        { pasto: "Pre nanna", icona: "🥛", alimenti: "Latte 200 ml; proteine 30 g; cereali 10 g", kcal: 245, ordine: 7 }
     ]
 };
 
-// Varianti dal file "Piani alimentari v7" (regole 1/12): kcal di pranzo e cena dalle tabelle del file regole
+// Varianti dal file "Piano Ricomposizione" (kcal di pranzo e cena dal file)
 const variantiON = [
-    { id: "on_v1", nome: "1- Pollo + salmone", pranzo: "Riso basmati 130 g; Pollo 100 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 560, cena: "Salmone 110 g; Patate 100 g; Insalata 200 g; Olio EVO 5 g", kcal_c: 450 },
-    { id: "on_v2", nome: "2- Pollo + merluzzo", pranzo: "Riso basmati 130 g; Pollo 100 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 560, cena: "Merluzzo 130 g; Cous cous 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 460 },
-    { id: "on_v3", nome: "3- Pollo sugo + merluzzo", pranzo: "Pasta 130 g; Pollo 100 g; Passata 150 g; Verdure miste 200 g; Olio EVO 5 g", kcal_p: 570, cena: "Merluzzo 130 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 420 },
-    { id: "on_v4", nome: "4- Tonno + bresaola", pranzo: "Pasta integrale 130 g; Tonno 110 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 555, cena: "Bresaola 70 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g; 1 frutto", kcal_c: 460 },
-    { id: "on_v5", nome: "5- Tonno + manzo", pranzo: "Pasta integrale 130 g; Tonno 110 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 555, cena: "Manzo magro 100 g; Pane integrale 40 g; Broccoli 200 g; Olio EVO 10 g", kcal_c: 450 },
-    { id: "on_v6", nome: "6- Ceci e pollo + merluzzo", pranzo: "Riso basmati 110 g; Ceci 120 g cotti; Pollo 70 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 540, cena: "Merluzzo 130 g; Pane integrale 40 g; Spinaci 200 g; Olio EVO 10 g", kcal_c: 420 },
-    { id: "on_v7", nome: "7- Pollo sugo + manzo", pranzo: "Pasta 130 g; Pollo 100 g; Passata 150 g; Zucchine 200 g; Olio EVO 5 g", kcal_p: 570, cena: "Manzo magro 100 g; Patate 120 g; Insalata 200 g; Olio EVO 10 g", kcal_c: 460 },
-    { id: "on_v8", nome: "8- Manzo + pollo", pranzo: "Riso basmati 130 g; Manzo magro 120 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 575, cena: "Pollo 100 g; Patate 120 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 450 },
-    { id: "on_v9", nome: "9- Gamberi + pollo", pranzo: "Riso basmati 130 g; Gamberi 140 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 545, cena: "Pollo 100 g; Pane integrale 40 g; Spinaci 200 g; Olio EVO 10 g", kcal_c: 420 }
+    { id: "on_v1", nome: "1- Pollo + salmone", pranzo: "Riso basmati 130 g; Pollo 130 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 590, cena: "Salmone 130 g; Patate 100 g; Insalata 200 g; Olio EVO 5 g", kcal_c: 480 },
+    { id: "on_v2", nome: "2- Pollo + merluzzo", pranzo: "Riso basmati 130 g; Pollo 130 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 590, cena: "Merluzzo 160 g; Cous cous 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 490 },
+    { id: "on_v3", nome: "3- Pollo sugo + merluzzo", pranzo: "Pasta 130 g; Pollo 130 g; Passata 150 g; Verdure miste 200 g; Olio EVO 5 g", kcal_p: 600, cena: "Merluzzo 160 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 450 },
+    { id: "on_v4", nome: "4- Tonno + bresaola", pranzo: "Pasta integrale 130 g; Tonno 130 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 590, cena: "Bresaola 90 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g; 1 frutto", kcal_c: 490 },
+    { id: "on_v5", nome: "5- Tonno + manzo", pranzo: "Pasta integrale 130 g; Tonno 130 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 590, cena: "Manzo magro 120 g; Pane integrale 40 g; Broccoli 200 g; Olio EVO 10 g", kcal_c: 480 },
+    { id: "on_v6", nome: "6- Ceci e pollo + merluzzo", pranzo: "Riso basmati 110 g; Ceci 120 g cotti; Pollo 90 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 570, cena: "Merluzzo 160 g; Pane integrale 40 g; Spinaci 200 g; Olio EVO 10 g", kcal_c: 450 },
+    { id: "on_v7", nome: "7- Pollo sugo + manzo", pranzo: "Pasta 130 g; Pollo 130 g; Passata 150 g; Zucchine 200 g; Olio EVO 5 g", kcal_p: 600, cena: "Manzo magro 120 g; Patate 120 g; Insalata 200 g; Olio EVO 10 g", kcal_c: 490 },
+    { id: "on_v8", nome: "8- Manzo + pollo", pranzo: "Riso basmati 130 g; Manzo magro 140 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 610, cena: "Pollo 120 g; Patate 120 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 480 },
+    { id: "on_v9", nome: "9- Gamberi + pollo", pranzo: "Riso basmati 130 g; Gamberi 160 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 570, cena: "Pollo 120 g; Pane integrale 40 g; Spinaci 200 g; Olio EVO 10 g", kcal_c: 450 }
 ];
 
 const variantiOFF = [
-    { id: "off_v1", nome: "1- Tonno + manzo", pranzo: "Pasta integrale 130 g; Tonno 100 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 545, cena: "Manzo magro 100 g; Pane integrale 40 g; Broccoli 200 g; Olio EVO 10 g", kcal_c: 440 },
-    { id: "off_v2", nome: "2- Pollo + merluzzo", pranzo: "Riso basmati 110 g; Pollo 100 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 520, cena: "Merluzzo 130 g; Cous cous 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 460 },
-    { id: "off_v3", nome: "3- Ceci e pollo + merluzzo", pranzo: "Riso basmati 90 g; Ceci 120 g; Pollo 70 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 500, cena: "Merluzzo 130 g; Pane integrale 40 g; Spinaci 200 g; Olio EVO 10 g", kcal_c: 420 },
-    { id: "off_v4", nome: "4- Tonno + merluzzo", pranzo: "Pasta integrale 130 g; Tonno 100 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 545, cena: "Merluzzo 130 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 420 },
-    { id: "off_v5", nome: "5- Pollo + bresaola", pranzo: "Riso basmati 110 g; Pollo 100 g; Verdure miste 300 g; Olio EVO 5 g", kcal_p: 510, cena: "Bresaola 70 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 440 },
-    { id: "off_v6", nome: "6- Pollo + pollo", pranzo: "Pasta 130 g; Pollo 100 g; Passata 150 g; Zucchine 200 g; Olio EVO 5 g", kcal_p: 570, cena: "Pollo 100 g; Patate 120 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 450 },
-    { id: "off_v7", nome: "7- Gamberi + salmone", pranzo: "Riso basmati 130 g; Gamberi 140 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 545, cena: "Salmone 110 g; Patate 100 g; Insalata 200 g; Olio EVO 5 g", kcal_c: 450 }
+    { id: "off_v1", nome: "1- Tonno + manzo", pranzo: "Pasta integrale 130 g; Tonno 120 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 560, cena: "Manzo magro 120 g; Pane integrale 40 g; Broccoli 200 g; Olio EVO 10 g", kcal_c: 470 },
+    { id: "off_v2", nome: "2- Pollo + merluzzo", pranzo: "Riso basmati 110 g; Pollo 130 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 550, cena: "Merluzzo 160 g; Cous cous 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 490 },
+    { id: "off_v3", nome: "3- Ceci e pollo + merluzzo", pranzo: "Riso basmati 90 g; Ceci 120 g; Pollo 90 g; Zucchine 250 g; Olio EVO 5 g", kcal_p: 530, cena: "Merluzzo 160 g; Pane integrale 40 g; Spinaci 200 g; Olio EVO 10 g", kcal_c: 450 },
+    { id: "off_v4", nome: "4- Tonno + merluzzo", pranzo: "Pasta integrale 130 g; Tonno 120 g; Pomodori 250 g; Olio EVO 5 g", kcal_p: 560, cena: "Merluzzo 160 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 450 },
+    { id: "off_v5", nome: "5- Pollo + bresaola", pranzo: "Riso basmati 110 g; Pollo 130 g; Verdure miste 300 g; Olio EVO 5 g", kcal_p: 540, cena: "Bresaola 90 g; Pane integrale 40 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 470 },
+    { id: "off_v6", nome: "6- Pollo + pollo", pranzo: "Pasta 130 g; Pollo 130 g; Passata 150 g; Zucchine 200 g; Olio EVO 5 g", kcal_p: 600, cena: "Pollo 120 g; Patate 120 g; Verdure miste 200 g; Olio EVO 10 g", kcal_c: 480 },
+    { id: "off_v7", nome: "7- Gamberi + salmone", pranzo: "Riso basmati 130 g; Gamberi 160 g; Peperoni 250 g; Olio EVO 5 g", kcal_p: 570, cena: "Salmone 130 g; Patate 100 g; Insalata 200 g; Olio EVO 5 g", kcal_c: 480 }
 ];
 
 
@@ -87,22 +87,22 @@ const CATEGORIE = ["Basi", "Proteine", "Verdure e sughi", "Frutta", "Condimenti"
 
 // [alimento, quantità] per pranzo (p) e cena (c) di ogni variante
 const INGREDIENTI = {
-    on_v1: { p: [["riso",130],["pollo",100],["zucchine",250],["olio",5]], c: [["salmone",110],["patate",100],["insalata",200],["olio",5]] },
-    on_v2: { p: [["riso",130],["pollo",100],["peperoni",250],["olio",5]], c: [["merluzzo",130],["couscous",40],["verdure",200],["olio",10]] },
-    on_v3: { p: [["pasta",130],["pollo",100],["passata",150],["verdure",200],["olio",5]], c: [["merluzzo",130],["pane",40],["verdure",200],["olio",10]] },
-    on_v4: { p: [["pasta_int",130],["tonno",110],["pomodori",250],["olio",5]], c: [["bresaola",70],["pane",40],["verdure",200],["olio",10],["frutto",1]] },
-    on_v5: { p: [["pasta_int",130],["tonno",110],["pomodori",250],["olio",5]], c: [["manzo",100],["pane",40],["broccoli",200],["olio",10]] },
-    on_v6: { p: [["riso",110],["ceci",120],["pollo",70],["zucchine",250],["olio",5]], c: [["merluzzo",130],["pane",40],["spinaci",200],["olio",10]] },
-    on_v7: { p: [["pasta",130],["pollo",100],["passata",150],["zucchine",200],["olio",5]], c: [["manzo",100],["patate",120],["insalata",200],["olio",10]] },
-    on_v8: { p: [["riso",130],["manzo",120],["peperoni",250],["olio",5]], c: [["pollo",100],["patate",120],["verdure",200],["olio",10]] },
-    on_v9: { p: [["riso",130],["gamberi",140],["zucchine",250],["olio",5]], c: [["pollo",100],["pane",40],["spinaci",200],["olio",10]] },
-    off_v1: { p: [["pasta_int",130],["tonno",100],["pomodori",250],["olio",5]], c: [["manzo",100],["pane",40],["broccoli",200],["olio",10]] },
-    off_v2: { p: [["riso",110],["pollo",100],["peperoni",250],["olio",5]], c: [["merluzzo",130],["couscous",40],["verdure",200],["olio",10]] },
-    off_v3: { p: [["riso",90],["ceci",120],["pollo",70],["zucchine",250],["olio",5]], c: [["merluzzo",130],["pane",40],["spinaci",200],["olio",10]] },
-    off_v4: { p: [["pasta_int",130],["tonno",100],["pomodori",250],["olio",5]], c: [["merluzzo",130],["pane",40],["verdure",200],["olio",10]] },
-    off_v5: { p: [["riso",110],["pollo",100],["verdure",300],["olio",5]], c: [["bresaola",70],["pane",40],["verdure",200],["olio",10]] },
-    off_v6: { p: [["pasta",130],["pollo",100],["passata",150],["zucchine",200],["olio",5]], c: [["pollo",100],["patate",120],["verdure",200],["olio",10]] },
-    off_v7: { p: [["riso",130],["gamberi",140],["peperoni",250],["olio",5]], c: [["salmone",110],["patate",100],["insalata",200],["olio",5]] }
+    on_v1: { p: [["riso",130],["pollo",130],["zucchine",250],["olio",5]], c: [["salmone",130],["patate",100],["insalata",200],["olio",5]] },
+    on_v2: { p: [["riso",130],["pollo",130],["peperoni",250],["olio",5]], c: [["merluzzo",160],["couscous",40],["verdure",200],["olio",10]] },
+    on_v3: { p: [["pasta",130],["pollo",130],["passata",150],["verdure",200],["olio",5]], c: [["merluzzo",160],["pane",40],["verdure",200],["olio",10]] },
+    on_v4: { p: [["pasta_int",130],["tonno",130],["pomodori",250],["olio",5]], c: [["bresaola",90],["pane",40],["verdure",200],["olio",10],["frutto",1]] },
+    on_v5: { p: [["pasta_int",130],["tonno",130],["pomodori",250],["olio",5]], c: [["manzo",120],["pane",40],["broccoli",200],["olio",10]] },
+    on_v6: { p: [["riso",110],["ceci",120],["pollo",90],["zucchine",250],["olio",5]], c: [["merluzzo",160],["pane",40],["spinaci",200],["olio",10]] },
+    on_v7: { p: [["pasta",130],["pollo",130],["passata",150],["zucchine",200],["olio",5]], c: [["manzo",120],["patate",120],["insalata",200],["olio",10]] },
+    on_v8: { p: [["riso",130],["manzo",140],["peperoni",250],["olio",5]], c: [["pollo",120],["patate",120],["verdure",200],["olio",10]] },
+    on_v9: { p: [["riso",130],["gamberi",160],["zucchine",250],["olio",5]], c: [["pollo",120],["pane",40],["spinaci",200],["olio",10]] },
+    off_v1: { p: [["pasta_int",130],["tonno",120],["pomodori",250],["olio",5]], c: [["manzo",120],["pane",40],["broccoli",200],["olio",10]] },
+    off_v2: { p: [["riso",110],["pollo",130],["peperoni",250],["olio",5]], c: [["merluzzo",160],["couscous",40],["verdure",200],["olio",10]] },
+    off_v3: { p: [["riso",90],["ceci",120],["pollo",90],["zucchine",250],["olio",5]], c: [["merluzzo",160],["pane",40],["spinaci",200],["olio",10]] },
+    off_v4: { p: [["pasta_int",130],["tonno",120],["pomodori",250],["olio",5]], c: [["merluzzo",160],["pane",40],["verdure",200],["olio",10]] },
+    off_v5: { p: [["riso",110],["pollo",130],["verdure",300],["olio",5]], c: [["bresaola",90],["pane",40],["verdure",200],["olio",10]] },
+    off_v6: { p: [["pasta",130],["pollo",130],["passata",150],["zucchine",200],["olio",5]], c: [["pollo",120],["patate",120],["verdure",200],["olio",10]] },
+    off_v7: { p: [["riso",130],["gamberi",160],["peperoni",250],["olio",5]], c: [["salmone",130],["patate",100],["insalata",200],["olio",5]] }
 };
 
 const GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"];

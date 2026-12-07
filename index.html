@@ -35,8 +35,8 @@
         <div class="daybar" id="daybar" role="tablist" aria-label="Giorno della settimana"></div>
 
         <div class="hero">
-            <p class="hero-label">Kcal giornaliere</p>
-            <p class="hero-value"><span id="oggi-total-kcal">0</span><small>kcal</small></p>
+            <p class="hero-label">Piano alimentare</p>
+            <p class="hero-value is-text"><span>Piano Ricomposizione</span><span id="oggi-total-kcal" hidden>0</span></p>
             <span id="oggi-day-type" class="pill"></span>
             <div class="hero-split" id="hero-split"></div>
         </div>
@@ -75,6 +75,16 @@
             <p class="muted">Ogni variante è una coppia già bilanciata: scegline una per giorno.</p>
         </div>
         <div id="scegli-pasti-container" class="stack"></div>
+        <details class="card alt-card">
+            <summary><h2>Alternative pranzo (1:1)</h2></summary>
+            <p class="muted">Sostituzioni con stesse kcal e proteine.</p>
+            <table class="alt-table"><thead><tr><th>Originale</th><th>Alternativa 1:1</th><th>Quantità</th></tr></thead><tbody><tr><td>Pollo 130 g</td><td><strong>Manzo magro</strong></td><td>130 g</td></tr><tr><td>Pollo 130 g</td><td><strong>Merluzzo</strong></td><td>180 g</td></tr><tr><td>Pollo 130 g</td><td><strong>Tonno naturale</strong></td><td>130 g</td></tr><tr><td>Pollo 130 g</td><td><strong>Gamberi</strong></td><td>160 g</td></tr><tr><td>Tonno 130 g</td><td><strong>Pollo</strong></td><td>130 g</td></tr><tr><td>Tonno 130 g</td><td><strong>Merluzzo</strong></td><td>180 g</td></tr><tr><td>Manzo 140 g</td><td><strong>Pollo</strong></td><td>140 g</td></tr><tr><td>Manzo 140 g</td><td><strong>Salmone</strong></td><td>120 g</td></tr><tr><td>Gamberi 160 g</td><td><strong>Pollo</strong></td><td>130 g</td></tr><tr><td>Gamberi 160 g</td><td><strong>Merluzzo</strong></td><td>180 g</td></tr><tr><td>Riso basmati 130 g</td><td><strong>Pasta</strong></td><td>130 g</td></tr><tr><td>Riso basmati 130 g</td><td><strong>Patate</strong></td><td>250 g</td></tr><tr><td>Pasta 130 g</td><td><strong>Riso basmati</strong></td><td>130 g</td></tr><tr><td>Pasta 130 g</td><td><strong>Cous cous</strong></td><td>130 g</td></tr><tr><td>Pasta integrale 130 g</td><td><strong>Riso basmati</strong></td><td>130 g</td></tr><tr><td>Zucchine/Peperoni/Verdure 250 g</td><td><strong>Insalata/Spinaci/Broccoli</strong></td><td>250 g</td></tr><tr><td>Passata 150 g</td><td><strong>Pomodori</strong></td><td>150 g</td></tr></tbody></table>
+        </details>
+        <details class="card alt-card">
+            <summary><h2>Alternative cena (1:1)</h2></summary>
+            <p class="muted">Sostituzioni con stesse kcal e proteine.</p>
+            <table class="alt-table"><thead><tr><th>Originale</th><th>Alternativa 1:1</th><th>Quantità</th></tr></thead><tbody><tr><td>Merluzzo 160 g</td><td><strong>Pollo</strong></td><td>120 g</td></tr><tr><td>Merluzzo 160 g</td><td><strong>Manzo magro</strong></td><td>120 g</td></tr><tr><td>Merluzzo 160 g</td><td><strong>Tonno naturale</strong></td><td>130 g</td></tr><tr><td>Salmone 130 g</td><td><strong>Manzo magro</strong></td><td>130 g</td></tr><tr><td>Salmone 130 g</td><td><strong>Pollo</strong></td><td>140 g</td></tr><tr><td>Manzo 120 g</td><td><strong>Pollo</strong></td><td>120 g</td></tr><tr><td>Manzo 120 g</td><td><strong>Merluzzo</strong></td><td>160 g</td></tr><tr><td>Pollo 120 g</td><td><strong>Manzo magro</strong></td><td>120 g</td></tr><tr><td>Pollo 120 g</td><td><strong>Merluzzo</strong></td><td>160 g</td></tr><tr><td>Bresaola 90 g</td><td><strong>Prosciutto crudo sgrassato</strong></td><td>90 g</td></tr><tr><td>Bresaola 90 g</td><td><strong>Tonno naturale</strong></td><td>100 g</td></tr><tr><td>Patate 100–120 g</td><td><strong>Pane integrale</strong></td><td>40–50 g</td></tr><tr><td>Patate 100–120 g</td><td><strong>Cous cous</strong></td><td>40–50 g</td></tr><tr><td>Pane integrale 40 g</td><td><strong>Patate</strong></td><td>120 g</td></tr><tr><td>Pane integrale 40 g</td><td><strong>Cous cous</strong></td><td>40 g</td></tr><tr><td>Cous cous 40 g</td><td><strong>Pane integrale</strong></td><td>40 g</td></tr><tr><td>Cous cous 40 g</td><td><strong>Patate</strong></td><td>100 g</td></tr><tr><td>Verdure 200 g</td><td><strong>Insalata/Spinaci/Broccoli</strong></td><td>200 g</td></tr></tbody></table>
+        </details>
     </section>
 
     <!-- PREP -->
@@ -103,7 +113,7 @@
         </div>
     </section>
 
-    <footer class="foot">Registered vinsDOTit v.2.3</footer>
+    <footer class="foot">Registered vinsDOTit v.2.4</footer>
 
 </main>
 

@@ -306,7 +306,6 @@ input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px s
 .tag.WE, .tag.SAB, .tag.DOM { background: var(--primary-soft); color: var(--primary); }
 .foot { text-align: center; color: var(--muted); font-size: .6rem; font-weight: 600; letter-spacing: .04em; padding: 1.4rem 0 .2rem; }
 
-.hero-value.is-text { font-size: 1.5rem; line-height: 1.15; }
 .alt-card summary { cursor: pointer; list-style: none; }
 .alt-card summary::-webkit-details-marker { display: none; }
 .alt-card summary h2::after { content: " ▾"; color: var(--muted); font-size: .8em; }
